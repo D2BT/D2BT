@@ -31,13 +31,6 @@ Actuellement à la recherche d'un **stage (4 à 6 mois)** pour mettre mes compé
 
 ---
 
-### 📊 Statistiques GitHub & Activité
-
-![Stats de Quentin](https://github-readme-stats.vercel.app/api?username=D2BT&show_icons=true&theme=tokyonight&count_private=true)
-![Top Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=D2BT&layout=compact&theme=tokyonight)
-
----
-
 ### 📫 Me contacter
 * **LinkedIn :** [linkedin.com/in/quentin-debrabant](https://www.linkedin.com/in/quentin-debrabant/)
 * **Email :** quentindbbt@gmail.com
